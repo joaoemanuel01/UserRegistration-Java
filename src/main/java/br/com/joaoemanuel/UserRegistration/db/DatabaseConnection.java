@@ -6,9 +6,9 @@ import java.sql.SQLException;
 
 public class DatabaseConnection {
     // Configurações do banco de dados
-    private static final String URL = "jdbc:postgresql://localhost:5432/MeuBanco"; // nome do seu banco
-    private static final String USER = "postgres"; // seu usuário do banco
-    private static final String PASSWORD = "2612006"; // sua senha do banco
+    private static final String URL = "jdbc:postgresql://localhost:5432/MeuBanco"; // nome do banco
+    private static final String USER = "******"; // usuário do banco
+    private static final String PASSWORD = "******"; // senha do banco
 
     // Método que retorna a conexão
     public static Connection getConnection() {
